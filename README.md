@@ -8,4 +8,10 @@ Empreendedor e construtor de IA — transformo problemas em produtos entregues u
 Pinned repos below are the deep dives — each README documents the problem, the AI-assisted workflow, the architecture, and real evidence of impact.
 Os repositórios fixados abaixo são os cases completos — cada README documenta o problema, o fluxo de trabalho assistido por IA, a arquitetura e evidências reais de impacto.
 
+**OptoMax** — B2B SaaS for clinical management in optometry practices, in production since May 2026. Source is private (patient health data + active billing); full case study available on request.
+**OptoMax** — SaaS B2B de gestão clínica para óticas, em produção desde maio de 2026. Código-fonte privado (dado de saúde de paciente + cobrança ativa); case study completo disponível sob pedido.
+
+Also public but not pinned: [site-wow](https://github.com/octaviosilva2/site-wow) and [site-victor-estetica](https://github.com/octaviosilva2/site-victor-estetica) — client sites, less technical depth than the projects above.
+Também públicos, sem destaque: [site-wow](https://github.com/octaviosilva2/site-wow) e [site-victor-estetica](https://github.com/octaviosilva2/site-victor-estetica) — sites de cliente, com menos profundidade técnica que os projetos acima.
+
 [LinkedIn](https://linkedin.com/in/octaviosilva)
