@@ -9,7 +9,7 @@ Pinned repos below are the deep dives — each README documents the problem, the
 Os repositórios fixados abaixo são os cases completos — cada README documenta o problema, o fluxo de trabalho assistido por IA, a arquitetura e evidências reais de impacto.
 
 **OptoMax** — B2B SaaS for clinical management in optometry practices, in production since May 2026. Source is private (patient health data + active billing); full case study available on request.
-**OptoMax** — SaaS B2B de gestão clínica para óticas, em produção desde maio de 2026. Código-fonte privado (dado de saúde de paciente + cobrança ativa); case study completo disponível sob pedido.
+**OptoMax** — SaaS B2B de gestão clínica para optometristas, em produção desde maio de 2026. Código-fonte privado (dado de saúde de paciente + cobrança ativa); case study completo disponível sob pedido.
 
 Also shipped as freelance/consulting work with a partner — real integrations for
 outside clients (legacy Oracle ERP sync, government e-invoicing API, CRM builds):
