@@ -29,3 +29,4 @@ Also public but not pinned: [site-wow](https://github.com/octaviosilva2/site-wow
 Também públicos, sem destaque: [site-wow](https://github.com/octaviosilva2/site-wow) e [site-victor-estetica](https://github.com/octaviosilva2/site-victor-estetica) — sites de cliente, com menos profundidade técnica que os projetos acima.
 
 [LinkedIn](https://linkedin.com/in/octaviosilva)
+
