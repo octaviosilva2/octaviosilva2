@@ -1,51 +1,84 @@
-### Octavio
+# Octavio Silva
 
-**Business & AI builder — I turn problems into shipped products using Claude Code.**
-Empreendedor e construtor de IA — transformo problemas em produtos entregues usando Claude Code.
+**Product & AI Builder** — I turn business problems into working products, automations and data-driven tools.
 
-**Stack:** Claude Code · TypeScript / React / Next.js · Python · Supabase / PostgreSQL · API Integration & Automation
+I'm a Business & Economics student with hands-on experience across the whole cycle: product discovery, solution design, AI-assisted implementation, APIs, data integrations, testing, documentation and validation. I build products independently and collaborate with an engineering partner on larger, more complex client projects.
 
-Pinned repos below are the deep dives — each README documents the problem, the AI-assisted workflow, the architecture, and real evidence of impact.
-Os repositórios fixados abaixo são os cases completos — cada README documenta o problema, o fluxo de trabalho assistido por IA, a arquitetura e evidências reais de impacto.
+I use AI as an engineering accelerator and I'm fluent at directing it — I designed my own multi-agent, human-gated pipeline for building software with Claude Code (see [dev-agents](https://github.com/octaviosilva2/dev-agents)). Product decisions, architecture review, security checks and final validation stay under human judgment.
 
-**Built solo:** [dev-agents](https://github.com/octaviosilva2/dev-agents) (Claude Code
-agent pipeline) · [carrossel-studio](https://github.com/octaviosilva2/carrossel-studio)
-(content-generation SaaS, paying clients) ·
-[crm-completo-escaleia](https://github.com/octaviosilva2/crm-completo-escaleia)
-(internal agency CRM).
-**Construídos sozinho:** [dev-agents](https://github.com/octaviosilva2/dev-agents)
-(pipeline de agentes Claude Code) ·
-[carrossel-studio](https://github.com/octaviosilva2/carrossel-studio) (SaaS de geração
-de conteúdo, com clientes pagantes) ·
-[crm-completo-escaleia](https://github.com/octaviosilva2/crm-completo-escaleia) (CRM
-interno de agência).
+**Current focus:** AI-enabled products · Agentic workflows · SaaS · APIs and data integrations · Marketing and growth tools
 
-**Built in collaboration with Kauan** (partner; he led implementation on the client
-projects, I drove scope/integrations/architecture and shipped some pieces directly):
-[meta-ads](https://github.com/octaviosilva2/meta-ads) (agentic dashboard, pair-built) ·
-[moda-em-foco-crm](https://github.com/octaviosilva2/moda-em-foco-crm) ·
-[brand-open-notas-fiscais](https://github.com/octaviosilva2/brand-open-notas-fiscais)
-(government e-invoicing API) ·
-[cnn-crm](https://github.com/octaviosilva2/cnn-crm) ·
-[caete-sistema-comercial](https://github.com/octaviosilva2/caete-sistema-comercial)
-(legacy Oracle ERP sync) — freelance/consulting work for outside clients.
-**Construídos em colaboração com o Kauan** (sócio; ele liderou a implementação nos
-projetos de cliente, eu tocava escopo/integrações/arquitetura e entregava algumas
-partes diretamente): [meta-ads](https://github.com/octaviosilva2/meta-ads) (dashboard
-agêntico, construído em dupla) ·
-[moda-em-foco-crm](https://github.com/octaviosilva2/moda-em-foco-crm) ·
-[brand-open-notas-fiscais](https://github.com/octaviosilva2/brand-open-notas-fiscais)
-(API de nota fiscal eletrônica) ·
-[cnn-crm](https://github.com/octaviosilva2/cnn-crm) ·
-[caete-sistema-comercial](https://github.com/octaviosilva2/caete-sistema-comercial)
-(sincronização de ERP Oracle legado) — trabalho freelance/consultoria para clientes
-externos.
+## Selected work
 
-**OptoMax** — B2B SaaS for clinical management in optometry practices, in production since May 2026. Source is private (patient health data + active billing); full case study available on request.
-**OptoMax** — SaaS B2B de gestão clínica para optometristas, em produção desde maio de 2026. Código-fonte privado (dado de saúde de paciente + cobrança ativa); case study completo disponível sob pedido.
+### Meta Ads
+Agentic AI prototype that combines advertising performance data with natural-language actions over the Meta Marketing API.
+**Role:** Product thinking, agent and API integration, implementation and validation — pair-built with Kauan.
+→ [Repository](https://github.com/octaviosilva2/meta-ads)
 
-Also public but not pinned: [site-wow](https://github.com/octaviosilva2/site-wow) and [site-victor-estetica](https://github.com/octaviosilva2/site-victor-estetica) — client sites, less technical depth than the projects above.
-Também públicos, sem destaque: [site-wow](https://github.com/octaviosilva2/site-wow) e [site-victor-estetica](https://github.com/octaviosilva2/site-victor-estetica) — sites de cliente, com menos profundidade técnica que os projetos acima.
+### Carrossel Studio
+Multi-tenant SaaS for creating Instagram/X-style carousels through AI-assisted or manual workflows. In production, with paying clients.
+**Role:** Primary builder — product definition, architecture, implementation, deployment, onboarding and validation.
+→ [Repository](https://github.com/octaviosilva2/carrossel-studio)
+
+### OptoMax
+B2B SaaS for optometry clinic management: scheduling, patient workflows, digital prescriptions and subscription billing.
+**Role:** Product, validation, go-to-market and selected implementation, with a technical partner. The public repository is a sanitized portfolio snapshot; the live source stays private (patient health data + active billing).
+→ [Case study](https://github.com/octaviosilva2/optomax-case-study)
+
+### Dev Agents
+Claude Code plugin with a seven-stage, human-gated workflow for researching, specifying, building, testing and independently validating software features.
+**Role:** Primary builder and methodology designer.
+→ [Repository](https://github.com/octaviosilva2/dev-agents)
+
+### Caeté Commercial Intelligence
+Data integration and commercial-intelligence system connecting a legacy Oracle/WinThor ERP to a modern API and dashboard.
+**Role:** Product discovery, scope, integrations, validation and selected implementation — with an engineering partner.
+→ [Repository](https://github.com/octaviosilva2/caete-sistema-comercial)
+
+### Escale.IA CRM
+Internal CRM designed around the operating cycle of an AI implementation agency: sales, delivery, maintenance and finance.
+**Role:** Primary builder — from business rules and product structure to implementation and testing.
+→ [Repository](https://github.com/octaviosilva2/crm-completo-escaleia)
+
+**Also public:** [moda-em-foco-crm](https://github.com/octaviosilva2/moda-em-foco-crm) · [brand-open-notas-fiscais](https://github.com/octaviosilva2/brand-open-notas-fiscais) (Brazilian e-invoicing SOAP API) · [cnn-crm](https://github.com/octaviosilva2/cnn-crm) · [site-wow](https://github.com/octaviosilva2/site-wow) · [site-victor-estetica](https://github.com/octaviosilva2/site-victor-estetica) — client work and sites, less technical depth than the projects above.
+
+## How I work
+
+Problem → discovery → scope → solution design → implementation → testing → documentation → validation.
+
+I treat AI (and Claude Code specifically) as an engineering accelerator I know how to direct — not a substitute for technical reasoning or responsibility. Where it matters, I engineer the AI workflow itself: `dev-agents` is my own seven-stage pipeline with human approval gates and an independent validation step.
+
+## Toolbox
+
+TypeScript · React · Next.js · Python · FastAPI · PostgreSQL · Supabase · REST APIs · Anthropic API · MCP · Vercel · VPS
+
+## Background
+
+Business & Economics student with experience in entrepreneurship, product strategy, marketing, finance and international environments.
+
+Portuguese: Native · English: Working proficiency
+
+## Contact
 
 [LinkedIn](https://linkedin.com/in/octaviosilva)
 
+---
+
+<details>
+<summary><b>Português</b></summary>
+
+<br>
+
+**Product & AI Builder** — transformo problemas de negócio em produtos, automações e ferramentas orientadas a dados.
+
+Estudante de Administração/Economia com experiência prática em todo o ciclo: discovery de produto, desenho de solução, implementação assistida por IA, APIs, integrações de dados, testes, documentação e validação. Construo produtos de forma independente e colaboro com um parceiro de engenharia em projetos de cliente maiores e mais complexos.
+
+Uso IA como acelerador de engenharia e sei direcioná-la — desenhei minha própria esteira multi-agente com gates humanos para construir software com Claude Code ([dev-agents](https://github.com/octaviosilva2/dev-agents)). Decisões de produto, revisão de arquitetura, checagem de segurança e validação final continuam sob responsabilidade humana.
+
+**Foco atual:** produtos com IA · fluxos agênticos · SaaS · APIs e integrações de dados · ferramentas de marketing e growth.
+
+Os projetos em destaque acima trazem, cada um, o papel exato que tive e como a responsabilidade foi dividida quando houve colaboração.
+
+**Contato:** [LinkedIn](https://linkedin.com/in/octaviosilva)
+
+</details>
